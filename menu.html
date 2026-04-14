@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>RESTORAN BURGER SEDAP</title>
+    <style>
+        body{
+           background-color:orange;
+           font-family: 'Times New Roman';
+        }
+        table{
+            width: 70%;
+            padding: 0%;
+            background-color: peachpuff;
+            border: none;
+        }
+        ul{
+            list-style-type:none;
+            padding: 0%;
+        }
+        #navbar{
+            float: left;
+            padding: 0px;
+            margin: 0px;
+        }
+        #navbar>li {
+            width: 190px;
+            float: left;
+            text-align: center;
+        }
+        li>a{
+            background-color: black;
+            display: block;
+            line-height: 50px;
+            text-decoration: none;
+            color: white;
+        }
+        li>a:hover{
+            background:orange;
+        }
+        footer{
+            text-align: center;
+            padding: 2px;
+            background-color:black;
+            color: white;
+            margin-top:20px;
+        }
+    </style>
+    </head>
+<body>
+    <table align="center" border="3">
+    <tr>
+        <td colspan="3">
+            <img src="banner.png" height="250px" width="100%">
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <ul id="navbar">
+                <li><a href="index.html">LAMAN UTAMA</a></li>
+                <li><a href="menu.html">MENU</a></li>
+                <li><a href="komen.html">MAKLUM BALAS</a></li>
+            </ul>
+            <h1><marquee>SELAMAT DATANG KE RESTORAN BURGER SEDAP</marquee></h1>
+            <form>
+                <center>
+                    <p><b>SILA PILIH MENU</b> </p>
+                    Nama : <br>
+                    <input type="text" name="nama"><br><br>
+                    Nombor Telefon : <br>
+                    <input type="text" name="nombor telefon"><br><br>
+                    Jantina :  <br>
+                    <input type="radio" name="jantina" value="Lelaki">Lelaki <br>
+                    <input type="radio" name="jantina" value="Perempuan">Perempuan<br><br>
+                    Pilihan menu : 
+                    <select name="menu"><option>Set A Burger</option><option>Set B Burger</option></select><br><br>
+                    <input type="submit" value="Hantar">
+                    <input type="reset" value="Reset"><br><br>
+                </center>
+            </form>
+            <footer>
+                <p>“Hak Cipta@ww.burgersedap.com”</p>
+            </footer>
+        </td>
+    </tr>
+  
+</table>
+</body>
+</html> 
